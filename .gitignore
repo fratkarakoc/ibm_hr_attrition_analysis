@@ -1,0 +1,18 @@
+# Dataset
+data/raw/*.csv
+data/processed/*.parquet
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Hidden Info
+.env
+
+# Operating System
+.DS_Store

@@ -1,0 +1,1 @@
+\copy staging_hr_raw FROM 'data/raw/IBM-HR-Employee-Attrition.csv' WITH (FORMAT csv, HEADER true);
