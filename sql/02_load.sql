@@ -21,8 +21,8 @@ FROM staging_hr_raw
 
 
 INSERT INTO employees (
-    employee_number, department_id, job_role_id, age, attrition,
-    business_travel, daily_rate, distance_from_home, education_field,
+    employee_number, department_id, job_role_id, age, attrition, 
+	business_travel, daily_rate, distance_from_home, education_field,
     gender, hourly_rate, marital_status, monthly_income, monthly_rate,
     num_companies_worked, over_time, percent_salary_hike,
     total_working_years, training_times_last_year, years_at_company,
